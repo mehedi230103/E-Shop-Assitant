@@ -4,7 +4,7 @@ AI-powered e-shopping, customer support, and management system.
 
 This repository is the staged 30-day edition of SmartStock. Day 1 combines the original first seven foundation stages. The existing complete application remains in its own repository.
 
-## Day 1
+## Week 1
 
 - Next.js application shell with a real API liveness check.
 - FastAPI health, registration, customer/staff login, token refresh, logout, and session APIs.
